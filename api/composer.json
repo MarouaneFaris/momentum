@@ -33,7 +33,7 @@
         "symfony/rate-limiter": "8.1.*",
         "symfony/redis-messenger": "8.1.*",
         "symfony/resend-mailer": "8.1.*",
-        "symfony/runtime": "8.1.*",
+        "symfony/runtime": "8.2.*",
         "symfony/security-bundle": "^8.1.6",
         "symfony/serializer": "^8.1.6",
         "symfony/twig-bundle": "8.1.*",
