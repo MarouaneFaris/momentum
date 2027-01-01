@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   auto-merge:
-    name: Auto-merge patch and minor updates
+    name: Auto-merge patch updates
     runs-on: ubuntu-latest
     if: github.actor == 'dependabot[bot]'
 
@@ -19,10 +19,9 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Enable auto-merge for patch, minor, and security updates
+      - name: Enable auto-merge for patch and security updates
         if: |
           steps.metadata.outputs.update-type == 'version-update:semver-patch' ||
-          steps.metadata.outputs.update-type == 'version-update:semver-minor' ||
           steps.metadata.outputs.dependency-type == 'direct:security'
         run: gh pr merge --auto --merge "$PR_URL"
         env:
