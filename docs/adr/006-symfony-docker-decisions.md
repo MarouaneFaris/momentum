@@ -21,7 +21,7 @@ The main structure is as follow:
 3. frontend: this is the folder where the front is build, using ReactJS.
 
 To be able to add more containers, that could easily access the api and frontend folders, the docker context has been changed to the root of the project.  
-Unnecessary files are not included inside the context thanks to the [docker/.dockerignore](../../docker/.dockerignore) file.
+Unnecessary files are not included inside the context thanks to the [.dockerignore](../../.dockerignore) file, at the root because Docker only reads it there.
 
 ## Rationale
 

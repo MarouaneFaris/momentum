@@ -22,7 +22,7 @@ services:
       MERCURE_EXTRA_DIRECTIVES: |
         anonymous
         subscriptions
-        demo
+        playground
         cors_origins https://localhost:3000
       # See https://xdebug.org/docs/all_settings#mode
       XDEBUG_MODE: "${XDEBUG_MODE}"
@@ -50,7 +50,7 @@ services:
 
   frontend:
     user: "${DOCKER_UID}:${DOCKER_GID}"
-    image: node:lts-alpine
+    image: node:24-alpine
     restart: unless-stopped
     working_dir: /app
     env_file:
