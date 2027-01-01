@@ -7,7 +7,7 @@
 **/._*
 **/.dockerignore
 **/.DS_Store
-**/.git/
+**/.git
 **/.gitattributes
 **/.gitignore
 **/.gitmodules
@@ -21,7 +21,6 @@
 **/docker-compose.yml
 **/Dockerfile
 **/Thumbs.db
-docker/
 docs/
 api/public/bundles/
 api/tests/
@@ -32,7 +31,14 @@ api/.env.*.local
 api/.env.local
 api/.env.local.php
 api/.env.test
+.env.local
+.env.*.local
 frontend/node_modules
+frontend/.pnpm-store
+frontend/.corepack
+frontend/dist
+frontend/.env.local
+frontend/.env.*.local
 .vscode/
 .github/
 .claude/

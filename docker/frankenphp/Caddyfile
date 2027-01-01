@@ -25,11 +25,14 @@
 	encode zstd br gzip
 
 	mercure {
+		# The API and the frontend still use Mercure's 0.x tokens and topics, which Mercure 1.0 (FrankenPHP 1.13+)
+		# refuses without this. To remove once they use the 1.0 format.
+		protocol_version_compatibility 8
 		# Publisher JWT key
 		publisher_jwt {env.MERCURE_PUBLISHER_JWT_KEY} {env.MERCURE_PUBLISHER_JWT_ALG}
 		# Subscriber JWT key
 		subscriber_jwt {env.MERCURE_SUBSCRIBER_JWT_KEY} {env.MERCURE_SUBSCRIBER_JWT_ALG}
-		# Extra directives (anonymous, subscriptions, demo injected per env)
+		# Extra directives (anonymous, subscriptions, playground injected per env)
 		{$MERCURE_EXTRA_DIRECTIVES}
 	}
 
