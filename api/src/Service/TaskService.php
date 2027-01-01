@@ -19,8 +19,8 @@ use App\Repository\UserRepository;
 use App\Repository\UserWorkspaceRepository;
 use App\Utils\UuidHelper;
 use Doctrine\ORM\EntityManagerInterface;
-use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\HttpFoundation\Response;
+use Symfony\Contracts\EventDispatcher\EventDispatcherInterface;
 
 final readonly class TaskService
 {

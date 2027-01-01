@@ -25,10 +25,6 @@ updates:
     rebase-strategy: "auto"
     cooldown:
       default-days: 3
-    ignore:
-      # Symfony stays on 8.1, as extra.symfony.require in composer.json: Dependabot does not read it. Change both together.
-      - dependency-name: "symfony/*"
-        versions: [">=8.2"]
     groups:
       # Single group so only one PR touches composer.lock per run.
       # Majors stay ungrouped (individual PRs).

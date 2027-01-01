@@ -3,6 +3,14 @@ mercure:
         default:
             url: '%env(default::MERCURE_URL)%'
             public_url: '%env(default::MERCURE_PUBLIC_URL)%'
+            # The hub runs in 0.x compatibility (docker/frankenphp/Caddyfile): change both together.
+            protocol_version: '0.x'
             jwt:
                 secret: '%env(MERCURE_PUBLISHER_JWT_KEY)%'
                 publish: '*'
+
+when@test:
+    mercure:
+        hubs:
+            default:
+                http_client: app.tests.mercure_http_client
