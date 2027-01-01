@@ -33,6 +33,8 @@ export default function App() {
                         defaultTheme="system"
                         enableSystem={true}
                         disableTransitionOnChange
+                        // React 19 warns about next-themes' inline script, which never runs in a client-only app
+                        scriptProps={{ type: 'application/json' }}
                     >
                         <BrowserRouter>
                             <Suspense>
