@@ -6,6 +6,9 @@ parameters:
         - public/
         - src/
         - tests/
+    excludePaths:
+        # written by Symfony when its cache warms up, never committed
+        - config/reference.php (?)
     ignoreErrors:
         -
             identifier: return.type
