@@ -1,0 +1,21 @@
+name: End of Support
+
+permissions:
+  contents: read
+
+on:
+  schedule:
+    - cron: "0 6 * * 3"
+  workflow_dispatch: {}
+
+jobs:
+  end-of-support:
+    name: End of Support
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
+
+      - name: Check the end dates of Symfony, PHP, Node and Debian
+        run: scripts/check-end-of-support.sh
