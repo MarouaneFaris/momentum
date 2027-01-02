@@ -36,20 +36,3 @@ PRD and epic issues are **documentation only** — they are never directly imple
 | `prd:complete` | All sub-issues done; epic branch merged to main |
 
 Transitions: `prd:drafting` → `prd:ready` → `prd:active` → `prd:complete`
-
-## Creating labels in GitHub
-
-These labels don't exist yet. Create them with:
-
-```bash
-gh label create needs-triage --color "#e4e669" --description "Maintainer needs to evaluate"
-gh label create needs-info --color "#d93f0b" --description "Waiting on reporter for more information"
-gh label create ready-for-agent --color "#0075ca" --description "Fully specified, ready for an AFK agent"
-gh label create ready-for-human --color "#008672" --description "Requires human implementation"
-gh label create wontfix --color "#ffffff" --description "Will not be actioned"
-gh label create prd --color "#5319e7" --description "PRD / epic doc — never implement directly"
-gh label create prd:drafting --color "#bfd4f2" --description "PRD being written"
-gh label create prd:ready --color "#0075ca" --description "PRD finalized, ready to spawn sub-issues"
-gh label create prd:active --color "#e4e669" --description "Sub-issues created, work ongoing"
-gh label create prd:complete --color "#0e8a16" --description "All sub-issues done, epic merged"
-```
