@@ -2,7 +2,7 @@
   <title>Momentum — full lockup</title>
   <desc>Momentum logo: three stacked parallelogram stripes followed by the wordmark in Inter</desc>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@600&amp;display=swap');
     text { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
   </style>
   <g transform="translate(2, 6) skewX(-12)">
