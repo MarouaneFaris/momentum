@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="frontend/public/logo-lockup-dark.svg">
+  <img alt="Momentum" src="frontend/public/logo-lockup-light.svg" width="300">
+</picture>
+
 # Momentum
 
 [![CI](https://github.com/MarouaneFaris/momentum/actions/workflows/ci.yaml/badge.svg)](https://github.com/MarouaneFaris/momentum/actions/workflows/ci.yaml)
