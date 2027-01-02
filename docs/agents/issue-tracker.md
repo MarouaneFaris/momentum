@@ -59,9 +59,10 @@ State transitions:
 
 ## Linking sub-issues when creating issues from a PRD
 
-After creating each sub-issue, register it under the PRD:
+After creating each sub-issue, register it under the PRD. GitHub wants the issue's internal `id` here, not its number, sent as a number (`-F`, not `-f`):
 
 ```bash
+id=$(gh api repos/MarouaneFaris/momentum/issues/{new_issue_number} --jq .id)
 gh api repos/MarouaneFaris/momentum/issues/{prd_number}/sub_issues \
-  --method POST -f sub_issue_id={new_issue_number}
+  --method POST -F sub_issue_id="$id"
 ```
