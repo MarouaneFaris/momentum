@@ -99,7 +99,7 @@ Default label vocabulary (needs-triage, needs-info, ready-for-agent, ready-for-h
 
 ### Domain docs
 
-Multi-context: `CONTEXT-MAP.md` at root points to `frontend/CONTEXT.md` and `api/CONTEXT.md`; shared ADRs in `docs/adr/`. See `docs/agents/domain.md`.
+One shared `GLOSSARY.md` at root for domain terms (created when the first term is settled). Technical notes per app: `CONTEXT-MAP.md` → `frontend/CONTEXT.md`, `api/CONTEXT.md`. Shared ADRs in `docs/adr/`. See `docs/agents/domain.md`.
 
 ### Commit convention
 
